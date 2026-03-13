@@ -1,0 +1,22 @@
+{
+  "name": "govspend-cli",
+  "version": "1.0.0",
+  "description": "CLI for the GovSpend government spending intelligence API",
+  "type": "module",
+  "bin": {
+    "govspend-cli": "./bin/govspend-cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0"
+  }
+}
